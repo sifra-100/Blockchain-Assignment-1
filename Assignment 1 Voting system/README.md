@@ -29,7 +29,7 @@ The Voting Management System demonstrates the fundamental concepts of blockchain
 ## Project Structure
 
 ```text
-voting-management-system/
+Assignment 1 Voting system/
 │
 ├── Assignment 1 Screenshot/
 │   ├── Screenshot 2026-12-18 122348.png
